@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_standard" name="shell-type"/><title>CareCart</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"secondary-fixed":"#ffd9e1","on-primary":"#ffffff","surface-container-lowest":"#ffffff","on-secondary-fixed":"#3f001a","tertiary-fixed-dim":"#cfc4c8","surface-variant":"#ecdfe4","outline-variant":"#dbc0c5","on-background":"#201a1e","tertiary-container":"#746c6f","background":"#fff8f9","on-error-container":"#93000a","surface-container":"#f8eaf0","on-error":"#ffffff","on-surface-variant":"#554246","surface":"#fff8f9","tertiary":"#5b5457","on-tertiary-fixed-variant":"#4c4548","on-primary-container":"#ffedf0","tertiary-fixed":"#ebe0e3","on-primary-fixed-variant":"#851c44","primary-fixed":"#ffd9e0","inverse-surface":"#362e32","on-tertiary":"#ffffff","on-tertiary-fixed":"#201a1d","on-primary-fixed":"#3f001a","primary-container":"#b8456b","surface-bright":"#fff8f9","error":"#ba1a1a","inverse-on-surface":"#fbedf3","on-secondary-container":"#782542","surface-container-highest":"#ecdfe4","surface-container-high":"#f2e5ea","inverse-primary":"#ffb1c4","on-secondary-fixed-variant":"#7c2845","secondary-container":"#fd8fae","error-container":"#ffdad6","on-secondary":"#ffffff","surface-container-low":"#fef0f6","secondary-fixed-dim":"#ffb1c4","primary-fixed-dim":"#ffb1c4","surface-tint":"#a4355c","secondary":"#9a405d","surface-dim":"#e4d7dc","outline":"#887176","on-surface":"#201a1e","primary":"#992c53","on-tertiary-container":"#fbeff3"},"borderRadius":{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},"spacing":{"margin":"2rem","gutter":"1.5rem","space-xs":"0.25rem","space-xl":"2rem","space-md":"1rem","space-2xl":"3rem","gutter-mobile":"1rem","space-lg":"1.5rem","margin-mobile":"1rem","space-sm":"0.5rem"},"fontFamily":{"body-md":["Inter"],"price-md":["Inter"],"headline-lg-mobile":["Inter"],"label-lg":["Inter"],"headline-lg":["Inter"],"headline-md":["Inter"],"body-lg":["Inter"],"title-md":["Inter"],"label-md":["Inter"],"body-sm":["Inter"],"display-lg":["Inter"],"headline-sm":["Inter"],"price-lg":["Inter"]},"fontSize":{"body-md":["1rem",{"lineHeight":"1.5rem","fontWeight":"400"}],"price-md":["1rem",{"lineHeight":"1.25rem","fontWeight":"700"}],"headline-lg-mobile":["1.5rem",{"lineHeight":"2rem","letterSpacing":"-0.01em","fontWeight":"600"}],"label-lg":["0.875rem",{"lineHeight":"1.25rem","letterSpacing":"0.01em","fontWeight":"600"}],"headline-lg":["2rem",{"lineHeight":"2.5rem","letterSpacing":"-0.015em","fontWeight":"600"}],"headline-md":["1.5rem",{"lineHeight":"2rem","letterSpacing":"-0.01em","fontWeight":"600"}],"body-lg":["1.125rem",{"lineHeight":"1.75rem","fontWeight":"400"}],"title-md":["1.125rem",{"lineHeight":"1.5rem","fontWeight":"600"}],"label-md":["0.75rem",{"lineHeight":"1rem","letterSpacing":"0.02em","fontWeight":"500"}],"body-sm":["0.875rem",{"lineHeight":"1.25rem","fontWeight":"400"}],"display-lg":["2.5rem",{"lineHeight":"3rem","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-sm":["1.25rem",{"lineHeight":"1.75rem","fontWeight":"600"}],"price-lg":["1.25rem",{"lineHeight":"1.5rem","fontWeight":"700"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface-container-lowest border-b-[3px] border-primary-container"><div class="h-20 max-w-[1440px] mx-auto px-margin flex items-center justify-between gap-gutter"><div class="flex items-center gap-space-md"><img alt="CareCart Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAUYrvNEhaWHTXS7-oWNiWbkVUnHCzZgZ9qNi68V6q4vIoUkW2d4IRLvWF6Tea4tss3ZP_O8YYPc2h7_u8ARGXcQuRtaFs7BGmASKN16zErQY7H7skNUDvdlOclV3RMOhaosEPqv631lGG-SqXexMEaQz5VIkyav1HTxaUxEXvB-qgzfuqBDzLz2NNh9dgnu_Z07qJC_xiC8Yi9AfIV5Ngarm-M5JkUuYh8kOh0KjKq"/><span class="font-title-md text-title-md text-on-surface">CareCart</span></div><div class="flex-1 max-w-xl mx-auto"><div class="relative flex items-center w-full"><span class="material-symbols-outlined absolute left-space-md text-primary-container pointer-events-none text-[20px]">search</span><input class="w-full rounded-full bg-surface py-space-sm pl-11 pr-space-lg text-body-sm font-body-sm text-on-surface placeholder:text-on-surface-variant/70 border border-outline-variant/60 focus:outline-none focus:border-primary-container transition-colors" placeholder="Search medicines, vitamins, baby care" type="search"/></div></div><div class="flex items-center gap-space-lg"><nav class="flex items-center gap-space-lg" data-active-classes="text-primary font-semibold"><a aria-current="page" class="transition-colors text-primary font-semibold" data-path="catalog" href="#">Shop Medicines</a><a class="text-label-lg font-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="prescriptions" href="#">Prescriptions</a><a class="text-label-lg font-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="login" href="#">Sign in</a></nav><a class="inline-flex items-center justify-center rounded-full bg-primary-container px-space-lg py-space-sm text-label-lg font-label-lg text-on-primary hover:bg-primary transition-colors" data-path="cart" href="#">Cart (2)</a><div class="w-8 h-8 rounded-full bg-primary flex items-center justify-center flex-shrink-0"><span class="material-symbols-outlined text-on-primary text-[18px]">person</span></div></div></div></header><main class="w-full pt-20 bg-surface min-h-[calc(100vh-4rem)]"><div class="max-w-[1440px] mx-auto px-margin"><div class="flex flex-col w-full">
+<!-- Top Notification / Value Proposition Banner -->
+<div class="w-full flex items-center justify-between py-space-sm px-space-md mb-space-md rounded-full bg-surface-container-low text-on-surface-variant font-label-md text-label-md">
+<div class="flex items-center gap-space-sm">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+<span class="font-semibold text-on-surface">Express Pharmacy Dispatch:</span>
+<span>Average 45-minute arrival across Lagos Mainland, Island &amp; Abuja Metro.</span>
+</div>
+<div class="flex items-center gap-space-lg text-primary-container font-medium">
+<span class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px]">verified</span> 100% Verified Sourced</span>
+<span class="flex items-center gap-space-xs"><span class="material-symbols-outlined text-[16px]">lock</span> NAFDAC Certified</span>
+</div>
+</div>
+<!-- Section 1: Hero Strip -->
+<section class="w-full mb-space-2xl">
+<div class="w-full bg-[#FAEEF2] rounded-xl px-space-2xl py-12 flex flex-col md:flex-row items-center justify-between gap-space-xl overflow-hidden relative shadow-sm">
+<!-- Left Content -->
+<div class="flex-1 max-w-xl z-10">
+<div class="inline-flex items-center gap-space-xs px-space-md py-space-xs rounded-full bg-surface-container-lowest text-primary-container font-label-md text-label-md mb-space-md shadow-sm">
+<span class="material-symbols-outlined text-[15px]">local_pharmacy</span>
+<span>CareCart Fast Delivery</span>
+</div>
+<h1 class="font-display-lg text-display-lg text-[#2A2327] tracking-tight mb-space-md leading-tight">
+          Care, one click away.
+        </h1>
+<p class="font-body-lg text-body-lg text-[#6B5F64] mb-space-xl max-w-lg">
+          Order medicines, vitamins and essentials. Delivered to your door.
+        </p>
+<div class="flex items-center gap-space-md">
+<a class="inline-flex items-center justify-center rounded-full bg-[#B8456B] hover:bg-[#8A3350] transition-colors text-white font-label-lg text-label-lg px-8 py-3.5 shadow-sm" href="#popular-catalog">
+            Shop now
+          </a>
+<div class="flex items-center gap-space-xs text-[#6B5F64] font-body-sm text-body-sm pl-space-sm">
+<span class="material-symbols-outlined text-primary-container text-[18px]">schedule</span>
+<span>24/7 Pharmacist on duty</span>
+</div>
+</div>
+</div>
+<!-- Right Content: Clean Flat Packaging Illustration -->
+<div class="w-full md:w-auto flex-shrink-0 flex items-center justify-center z-10">
+<div class="relative w-80 h-64 flex items-center justify-center">
+<!-- Ambient circular backdrop -->
+<div class="absolute w-56 h-56 rounded-full bg-[#F5E2E8]"></div>
+<!-- Flat SVG Minimalist Packaging (No photos, no gradients, clean flat aesthetic) -->
+<svg class="relative z-10 w-72 h-60" fill="none" viewbox="0 0 288 240" xmlns="http://www.w3.org/2000/svg">
+<!-- Box (Medicine packaging carton) -->
+<rect fill="#FFFFFF" height="150" rx="10" width="105" x="40" y="55"></rect>
+<rect fill="#B8456B" height="42" rx="10" width="105" x="40" y="55"></rect>
+<rect fill="#B8456B" height="12" width="105" x="40" y="85"></rect>
+<!-- Box graphics & typography cues -->
+<rect fill="#2A2327" height="6" rx="3" width="54" x="52" y="112"></rect>
+<rect fill="#EADFE3" height="4" rx="2" width="78" x="52" y="124"></rect>
+<rect fill="#EADFE3" height="4" rx="2" width="60" x="52" y="133"></rect>
+<rect fill="#EADFE3" height="4" rx="2" width="40" x="52" y="142"></rect>
+<!-- Flat Cross symbol on box -->
+<rect fill="#B8456B" height="5" rx="2" width="16" x="114" y="166"></rect>
+<rect fill="#B8456B" height="16" rx="2" width="5" x="119.5" y="160.5"></rect>
+<!-- Bottle (Pharmaceutical container) -->
+<!-- Bottle neck & cap -->
+<rect fill="#8A3350" height="24" rx="5" width="44" x="180" y="44"></rect>
+<rect fill="#EADFE3" height="10" width="32" x="186" y="68"></rect>
+<!-- Bottle main body -->
+<rect fill="#FFFFFF" height="127" rx="14" width="84" x="160" y="78"></rect>
+<!-- Bottle label -->
+<rect fill="#FAEEF2" height="74" width="84" x="160" y="102"></rect>
+<rect fill="#2A2327" height="6" rx="3" width="46" x="172" y="116"></rect>
+<rect fill="#6B5F64" height="3" rx="1.5" width="58" x="172" y="127"></rect>
+<rect fill="#6B5F64" height="3" rx="1.5" width="42" x="172" y="134"></rect>
+<!-- Round pill icon graphic on bottle -->
+<circle cx="202" cy="154" fill="#B8456B" r="8"></circle>
+<path d="M197 154h10" stroke="#FFFFFF" stroke-linecap="round" stroke-width="2"></path>
+<!-- Dropper Pipette / Tablet blister detail -->
+<rect fill="#FFFFFF" height="65" rx="6" width="32" x="228" y="130"></rect>
+<circle cx="238" cy="144" fill="#FAEEF2" r="4.5"></circle>
+<circle cx="250" cy="144" fill="#B8456B" r="4.5"></circle>
+<circle cx="238" cy="162" fill="#B8456B" r="4.5"></circle>
+<circle cx="250" cy="162" fill="#FAEEF2" r="4.5"></circle>
+<circle cx="238" cy="180" fill="#FAEEF2" r="4.5"></circle>
+<circle cx="250" cy="180" fill="#B8456B" r="4.5"></circle>
+</svg>
+</div>
+</div>
+</div>
+</section>
+<!-- Section 2: Category Tiles -->
+<section class="w-full mb-space-2xl">
+<div class="flex items-center justify-between mb-space-lg">
+<div>
+<span class="text-label-md font-label-md text-primary-container tracking-wider uppercase">Care Essentials</span>
+<h2 class="font-headline-sm text-headline-sm text-[#2A2327] mt-0.5">Explore by Health Need</h2>
+</div>
+<a class="inline-flex items-center gap-space-xs text-label-lg font-label-lg text-primary-container hover:text-[#8A3350] transition-colors" href="#">
+<span>View all 18 categories</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<!-- 6 Category Tiles -->
+<div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-gutter">
+<!-- 1. Pain Relief -->
+<a class="group flex flex-col items-center text-center p-space-lg rounded-2xl bg-[#FAEEF2] hover:bg-surface-container-lowest transition-all duration-200 shadow-sm" href="#">
+<div class="w-14 h-14 rounded-full bg-surface-container-lowest flex items-center justify-center mb-space-md group-hover:scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined text-[#B8456B] text-[28px]">healing</span>
+</div>
+<span class="font-label-lg text-label-lg text-[#2A2327] font-semibold">Pain Relief</span>
+<span class="font-label-md text-label-md text-[#6B5F64] mt-1">42 items</span>
+</a>
+<!-- 2. Cold & Flu -->
+<a class="group flex flex-col items-center text-center p-space-lg rounded-2xl bg-[#FAEEF2] hover:bg-surface-container-lowest transition-all duration-200 shadow-sm" href="#">
+<div class="w-14 h-14 rounded-full bg-surface-container-lowest flex items-center justify-center mb-space-md group-hover:scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined text-[#B8456B] text-[28px]">thermostat</span>
+</div>
+<span class="font-label-lg text-label-lg text-[#2A2327] font-semibold">Cold &amp; Flu</span>
+<span class="font-label-md text-label-md text-[#6B5F64] mt-1">36 items</span>
+</a>
+<!-- 3. Vitamins -->
+<a class="group flex flex-col items-center text-center p-space-lg rounded-2xl bg-[#FAEEF2] hover:bg-surface-container-lowest transition-all duration-200 shadow-sm" href="#">
+<div class="w-14 h-14 rounded-full bg-surface-container-lowest flex items-center justify-center mb-space-md group-hover:scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined text-[#B8456B] text-[28px]">vital_signs</span>
+</div>
+<span class="font-label-lg text-label-lg text-[#2A2327] font-semibold">Vitamins</span>
+<span class="font-label-md text-label-md text-[#6B5F64] mt-1">58 items</span>
+</a>
+<!-- 4. Baby Care -->
+<a class="group flex flex-col items-center text-center p-space-lg rounded-2xl bg-[#FAEEF2] hover:bg-surface-container-lowest transition-all duration-200 shadow-sm" href="#">
+<div class="w-14 h-14 rounded-full bg-surface-container-lowest flex items-center justify-center mb-space-md group-hover:scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined text-[#B8456B] text-[28px]">child_care</span>
+</div>
+<span class="font-label-lg text-label-lg text-[#2A2327] font-semibold">Baby Care</span>
+<span class="font-label-md text-label-md text-[#6B5F64] mt-1">29 items</span>
+</a>
+<!-- 5. First Aid -->
+<a class="group flex flex-col items-center text-center p-space-lg rounded-2xl bg-[#FAEEF2] hover:bg-surface-container-lowest transition-all duration-200 shadow-sm" href="#">
+<div class="w-14 h-14 rounded-full bg-surface-container-lowest flex items-center justify-center mb-space-md group-hover:scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined text-[#B8456B] text-[28px]">medical_services</span>
+</div>
+<span class="font-label-lg text-label-lg text-[#2A2327] font-semibold">First Aid</span>
+<span class="font-label-md text-label-md text-[#6B5F64] mt-1">19 items</span>
+</a>
+<!-- 6. Antibiotics -->
+<a class="group flex flex-col items-center text-center p-space-lg rounded-2xl bg-[#FAEEF2] hover:bg-surface-container-lowest transition-all duration-200 shadow-sm" href="#">
+<div class="w-14 h-14 rounded-full bg-surface-container-lowest flex items-center justify-center mb-space-md group-hover:scale-105 transition-transform duration-200">
+<span class="material-symbols-outlined text-[#B8456B] text-[28px]">medication</span>
+</div>
+<span class="font-label-lg text-label-lg text-[#2A2327] font-semibold">Antibiotics</span>
+<span class="font-label-md text-label-md text-[#6B5F64] mt-1">Rx Only</span>
+</a>
+</div>
+</section>
+<!-- Section 3: Section Heading -->
+<section class="w-full mb-space-xl" id="popular-catalog">
+<div class="flex flex-col items-start">
+<h2 class="font-headline-lg text-headline-lg text-[#2A2327] font-semibold">
+        Popular right now
+      </h2>
+<div class="w-12 h-1 bg-[#B8456B] rounded-full mt-2"></div>
+</div>
+</section>
+<!-- Section 4: Product Grid (4 columns, 8 cards) -->
+<section class="w-full mb-space-2xl">
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter">
+<!-- Card 1: Paracetamol 500mg -->
+<div class="w-full bg-[#FFFFFF] rounded-xl p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow duration-200">
+<div>
+<!-- Flat Packaging Container -->
+<div class="w-full aspect-square bg-[#FAEEF2] rounded-lg mb-space-md flex items-center justify-center relative overflow-hidden">
+<svg class="w-24 h-24" fill="none" viewbox="0 0 96 96">
+<!-- Flat blister pack of tablets -->
+<rect fill="#FFFFFF" height="64" rx="6" width="60" x="18" y="16"></rect>
+<circle cx="33" cy="32" fill="#EADFE3" r="7"></circle>
+<circle cx="63" cy="32" fill="#EADFE3" r="7"></circle>
+<circle cx="33" cy="48" fill="#B8456B" r="7"></circle>
+<circle cx="63" cy="48" fill="#B8456B" r="7"></circle>
+<circle cx="33" cy="64" fill="#EADFE3" r="7"></circle>
+<circle cx="63" cy="64" fill="#EADFE3" r="7"></circle>
+<path d="M28 48h10M58 48h10" stroke="#FFFFFF" stroke-width="1.5"></path>
+</svg>
+</div>
+<span class="font-label-md text-label-md text-[#6B5F64] uppercase tracking-wider block mb-1">Pain Relief</span>
+<h3 class="font-title-md text-title-md text-[#2A2327] font-medium leading-snug line-clamp-1 mb-2">
+            Paracetamol 500mg (16 tablets)
+          </h3>
+<div class="font-price-lg text-price-lg text-[#B8456B] font-bold mb-2">
+            ₦600
+          </div>
+<p class="font-body-sm text-body-sm text-[#6B5F64] mb-space-lg flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-[#2E7D32]"></span>
+<span>In stock</span>
+</p>
+</div>
+<button class="w-full rounded-full bg-[#B8456B] hover:bg-[#8A3350] text-white font-label-lg text-label-lg py-2 px-4 transition-colors flex items-center justify-center gap-1.5" onclick="addToCart(this, 'Paracetamol 500mg')" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Add to cart</span>
+</button>
+</div>
+<!-- Card 2: Cough Relief Syrup -->
+<div class="w-full bg-[#FFFFFF] rounded-xl p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow duration-200">
+<div>
+<!-- Flat Packaging Container -->
+<div class="w-full aspect-square bg-[#FAEEF2] rounded-lg mb-space-md flex items-center justify-center relative overflow-hidden">
+<svg class="w-24 h-24" fill="none" viewbox="0 0 96 96">
+<!-- Flat medicine bottle -->
+<rect fill="#8A3350" height="10" rx="2" width="16" x="40" y="14"></rect>
+<rect fill="#EADFE3" height="6" width="12" x="42" y="24"></rect>
+<rect fill="#FFFFFF" height="52" rx="8" width="36" x="30" y="30"></rect>
+<rect fill="#FAEEF2" height="26" width="36" x="30" y="44"></rect>
+<rect fill="#B8456B" height="3" rx="1.5" width="22" x="34" y="50"></rect>
+<rect fill="#6B5F64" height="2" rx="1" width="16" x="34" y="56"></rect>
+<circle cx="48" cy="62" fill="#B8456B" r="2"></circle>
+</svg>
+</div>
+<span class="font-label-md text-label-md text-[#6B5F64] uppercase tracking-wider block mb-1">Cold &amp; Flu</span>
+<h3 class="font-title-md text-title-md text-[#2A2327] font-medium leading-snug line-clamp-1 mb-2">
+            Cough Relief Syrup 100ml
+          </h3>
+<div class="font-price-lg text-price-lg text-[#B8456B] font-bold mb-2">
+            ₦1,500
+          </div>
+<p class="font-body-sm text-body-sm text-[#6B5F64] mb-space-lg flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-[#2E7D32]"></span>
+<span>In stock</span>
+</p>
+</div>
+<button class="w-full rounded-full bg-[#B8456B] hover:bg-[#8A3350] text-white font-label-lg text-label-lg py-2 px-4 transition-colors flex items-center justify-center gap-1.5" onclick="addToCart(this, 'Cough Relief Syrup 100ml')" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Add to cart</span>
+</button>
+</div>
+<!-- Card 3: Vitamin C 1000mg -->
+<div class="w-full bg-[#FFFFFF] rounded-xl p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow duration-200">
+<div>
+<!-- Flat Packaging Container -->
+<div class="w-full aspect-square bg-[#FAEEF2] rounded-lg mb-space-md flex items-center justify-center relative overflow-hidden">
+<svg class="w-24 h-24" fill="none" viewbox="0 0 96 96">
+<!-- Flat vitamin tube -->
+<rect fill="#FFFFFF" height="66" rx="6" width="24" x="36" y="16"></rect>
+<rect fill="#B8456B" height="8" rx="2" width="28" x="34" y="12"></rect>
+<rect fill="#FAEEF2" height="34" width="24" x="36" y="32"></rect>
+<rect fill="#2A2327" height="3" rx="1.5" width="16" x="40" y="40"></rect>
+<rect fill="#6B5F64" height="2" rx="1" width="12" x="40" y="46"></rect>
+<circle cx="48" cy="55" fill="#B8456B" r="4"></circle>
+<path d="M46 55h4" stroke="#FFFFFF" stroke-width="1.5"></path>
+</svg>
+</div>
+<span class="font-label-md text-label-md text-[#6B5F64] uppercase tracking-wider block mb-1">Vitamins</span>
+<h3 class="font-title-md text-title-md text-[#2A2327] font-medium leading-snug line-clamp-1 mb-2">
+            Vitamin C 1000mg (20)
+          </h3>
+<div class="font-price-lg text-price-lg text-[#B8456B] font-bold mb-2">
+            ₦2,500
+          </div>
+<p class="font-body-sm text-body-sm text-[#6B5F64] mb-space-lg flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-[#2E7D32]"></span>
+<span>In stock</span>
+</p>
+</div>
+<button class="w-full rounded-full bg-[#B8456B] hover:bg-[#8A3350] text-white font-label-lg text-label-lg py-2 px-4 transition-colors flex items-center justify-center gap-1.5" onclick="addToCart(this, 'Vitamin C 1000mg')" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Add to cart</span>
+</button>
+</div>
+<!-- Card 4: Baby Wipes -->
+<div class="w-full bg-[#FFFFFF] rounded-xl p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow duration-200">
+<div>
+<!-- Flat Packaging Container -->
+<div class="w-full aspect-square bg-[#FAEEF2] rounded-lg mb-space-md flex items-center justify-center relative overflow-hidden">
+<svg class="w-24 h-24" fill="none" viewbox="0 0 96 96">
+<!-- Flat wet wipes pouch -->
+<rect fill="#FFFFFF" height="42" rx="10" width="60" x="18" y="28"></rect>
+<rect fill="#FAEEF2" height="20" rx="6" width="32" x="32" y="38"></rect>
+<rect fill="#B8456B" height="10" rx="4" width="24" x="36" y="43"></rect>
+<rect fill="#6B5F64" height="2" rx="1" width="16" x="24" y="60"></rect>
+</svg>
+</div>
+<span class="font-label-md text-label-md text-[#6B5F64] uppercase tracking-wider block mb-1">Baby Care</span>
+<h3 class="font-title-md text-title-md text-[#2A2327] font-medium leading-snug line-clamp-1 mb-2">
+            Baby Wipes
+          </h3>
+<div class="font-price-lg text-price-lg text-[#B8456B] font-bold mb-2">
+            ₦1,200
+          </div>
+<p class="font-body-sm text-body-sm text-[#B45309] font-medium mb-space-lg flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-[#B45309]"></span>
+<span>Only 3 left</span>
+</p>
+</div>
+<button class="w-full rounded-full bg-[#B8456B] hover:bg-[#8A3350] text-white font-label-lg text-label-lg py-2 px-4 transition-colors flex items-center justify-center gap-1.5" onclick="addToCart(this, 'Baby Wipes')" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Add to cart</span>
+</button>
+</div>
+<!-- Card 5: Adhesive Plasters -->
+<div class="w-full bg-[#FFFFFF] rounded-xl p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow duration-200">
+<div>
+<!-- Flat Packaging Container -->
+<div class="w-full aspect-square bg-[#FAEEF2] rounded-lg mb-space-md flex items-center justify-center relative overflow-hidden">
+<svg class="w-24 h-24" fill="none" viewbox="0 0 96 96">
+<!-- Flat plaster box -->
+<rect fill="#FFFFFF" height="58" rx="6" width="44" x="26" y="20"></rect>
+<rect fill="#B8456B" height="16" width="44" x="26" y="20"></rect>
+<!-- Cross symbol -->
+<rect fill="#B8456B" height="3" rx="1" width="8" x="44" y="44"></rect>
+<rect fill="#B8456B" height="8" rx="1" width="3" x="46.5" y="41.5"></rect>
+<rect fill="#EADFE3" height="2" rx="1" width="32" x="32" y="58"></rect>
+<rect fill="#EADFE3" height="2" rx="1" width="22" x="32" y="63"></rect>
+</svg>
+</div>
+<span class="font-label-md text-label-md text-[#6B5F64] uppercase tracking-wider block mb-1">First Aid</span>
+<h3 class="font-title-md text-title-md text-[#2A2327] font-medium leading-snug line-clamp-1 mb-2">
+            Adhesive Plasters (50)
+          </h3>
+<div class="font-price-lg text-price-lg text-[#B8456B] font-bold mb-2">
+            ₦800
+          </div>
+<p class="font-body-sm text-body-sm text-[#6B5F64] mb-space-lg flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-[#2E7D32]"></span>
+<span>In stock</span>
+</p>
+</div>
+<button class="w-full rounded-full bg-[#B8456B] hover:bg-[#8A3350] text-white font-label-lg text-label-lg py-2 px-4 transition-colors flex items-center justify-center gap-1.5" onclick="addToCart(this, 'Adhesive Plasters (50)')" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Add to cart</span>
+</button>
+</div>
+<!-- Card 6: Amoxicillin 500mg (With Rx Badge) -->
+<div class="w-full bg-[#FFFFFF] rounded-xl p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow duration-200">
+<div>
+<!-- Flat Packaging Container -->
+<div class="w-full aspect-square bg-[#FAEEF2] rounded-lg mb-space-md flex items-center justify-center relative overflow-hidden">
+<svg class="w-24 h-24" fill="none" viewbox="0 0 96 96">
+<!-- Flat antibiotic box -->
+<rect fill="#FFFFFF" height="50" rx="6" width="52" x="22" y="24"></rect>
+<rect fill="#B3261E" height="14" width="52" x="22" y="24"></rect>
+<rect fill="#2A2327" height="4" rx="2" width="28" x="28" y="45"></rect>
+<rect fill="#6B5F64" height="2" rx="1" width="38" x="28" y="52"></rect>
+<rect fill="#6B5F64" height="2" rx="1" width="24" x="28" y="57"></rect>
+<!-- Pill capsule vector -->
+<rect fill="#B8456B" height="6" rx="3" width="16" x="52" y="62"></rect>
+<path d="M52 65h8" stroke="#FFFFFF" stroke-width="1"></path>
+</svg>
+</div>
+<div class="flex items-center justify-between gap-1 mb-1">
+<span class="font-label-md text-label-md text-[#6B5F64] uppercase tracking-wider">Antibiotics</span>
+<!-- Prominent Rx Badge with light red bg & thin 1px #B3261E border -->
+<span class="inline-flex items-center rounded-full bg-[#FDE8E8] border border-[#B3261E] text-[#B3261E] font-semibold text-xs px-2 py-0.5 leading-none">
+              Rx
+            </span>
+</div>
+<h3 class="font-title-md text-title-md text-[#2A2327] font-medium leading-snug line-clamp-1 mb-2">
+            Amoxicillin 500mg (21)
+          </h3>
+<div class="font-price-lg text-price-lg text-[#B8456B] font-bold mb-2">
+            ₦2,600
+          </div>
+<p class="font-body-sm text-body-sm text-[#6B5F64] mb-space-lg flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-[#2E7D32]"></span>
+<span>In stock</span>
+</p>
+</div>
+<button class="w-full rounded-full bg-[#B8456B] hover:bg-[#8A3350] text-white font-label-lg text-label-lg py-2 px-4 transition-colors flex items-center justify-center gap-1.5" onclick="addToCart(this, 'Amoxicillin 500mg')" type="button">
+<span class="material-symbols-outlined text-[16px]">upload_file</span>
+<span>Add to cart</span>
+</button>
+</div>
+<!-- Card 7: Digital Thermometer (Out of stock) -->
+<div class="w-full bg-[#FFFFFF] rounded-xl p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow duration-200 opacity-90">
+<div>
+<!-- Flat Packaging Container -->
+<div class="w-full aspect-square bg-[#FAEEF2] rounded-lg mb-space-md flex items-center justify-center relative overflow-hidden">
+<svg class="w-24 h-24" fill="none" viewbox="0 0 96 96">
+<!-- Flat digital thermometer -->
+<rect fill="#FFFFFF" height="52" rx="4" width="10" x="43" y="16"></rect>
+<path d="M48 68v12" stroke="#6B5F64" stroke-linecap="round" stroke-width="2"></path>
+<circle cx="48" cy="80" fill="#6B5F64" r="3"></circle>
+<rect fill="#EADFE3" height="12" rx="1" width="6" x="45" y="28"></rect>
+<rect fill="#2A2327" height="2" width="4" x="46" y="32"></rect>
+</svg>
+</div>
+<span class="font-label-md text-label-md text-[#6B5F64] uppercase tracking-wider block mb-1">First Aid &amp; Diagnostics</span>
+<h3 class="font-title-md text-title-md text-[#2A2327] font-medium leading-snug line-clamp-1 mb-2">
+            Digital Thermometer
+          </h3>
+<div class="font-price-lg text-price-lg text-[#B8456B] font-bold mb-2">
+            ₦3,200
+          </div>
+<p class="font-body-sm text-body-sm text-[#B3261E] font-medium mb-space-lg flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-[#B3261E]"></span>
+<span>Out of stock</span>
+</p>
+</div>
+<!-- Disabled greyed-out button -->
+<button class="w-full rounded-full bg-[#EADFE3] text-[#6B5F64] cursor-not-allowed font-label-lg text-label-lg py-2 px-4 flex items-center justify-center gap-1.5" disabled="" type="button">
+<span class="material-symbols-outlined text-[16px]">remove_shopping_cart</span>
+<span>Out of stock</span>
+</button>
+</div>
+<!-- Card 8: Hand Sanitizer 250ml -->
+<div class="w-full bg-[#FFFFFF] rounded-xl p-space-md flex flex-col justify-between shadow-sm hover:shadow-md transition-shadow duration-200">
+<div>
+<!-- Flat Packaging Container -->
+<div class="w-full aspect-square bg-[#FAEEF2] rounded-lg mb-space-md flex items-center justify-center relative overflow-hidden">
+<svg class="w-24 h-24" fill="none" viewbox="0 0 96 96">
+<!-- Flat pump bottle -->
+<path d="M43 14h16M48 14v8" stroke="#8A3350" stroke-linecap="round" stroke-width="3"></path>
+<rect fill="#8A3350" height="6" width="12" x="42" y="22"></rect>
+<rect fill="#FFFFFF" height="54" rx="8" width="32" x="32" y="28"></rect>
+<rect fill="#FAEEF2" height="24" width="32" x="32" y="44"></rect>
+<circle cx="48" cy="54" fill="#B8456B" r="5"></circle>
+<path d="M48 51v6M45 54h6" stroke="#FFFFFF" stroke-linecap="round" stroke-width="1.5"></path>
+</svg>
+</div>
+<span class="font-label-md text-label-md text-[#6B5F64] uppercase tracking-wider block mb-1">First Aid &amp; Hygiene</span>
+<h3 class="font-title-md text-title-md text-[#2A2327] font-medium leading-snug line-clamp-1 mb-2">
+            Hand Sanitizer 250ml
+          </h3>
+<div class="font-price-lg text-price-lg text-[#B8456B] font-bold mb-2">
+            ₦1,100
+          </div>
+<p class="font-body-sm text-body-sm text-[#6B5F64] mb-space-lg flex items-center gap-1">
+<span class="w-1.5 h-1.5 rounded-full bg-[#2E7D32]"></span>
+<span>In stock</span>
+</p>
+</div>
+<button class="w-full rounded-full bg-[#B8456B] hover:bg-[#8A3350] text-white font-label-lg text-label-lg py-2 px-4 transition-colors flex items-center justify-center gap-1.5" onclick="addToCart(this, 'Hand Sanitizer 250ml')" type="button">
+<span class="material-symbols-outlined text-[16px]">add_shopping_cart</span>
+<span>Add to cart</span>
+</button>
+</div>
+</div>
+</section>
+<!-- Support & Prescription Guidance Info Tile -->
+<section class="w-full mb-space-2xl">
+<div class="w-full rounded-2xl bg-[#FFFFFF] p-space-xl flex flex-col md:flex-row items-center justify-between gap-space-lg shadow-sm">
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-[#FAEEF2] flex items-center justify-center flex-shrink-0">
+<span class="material-symbols-outlined text-[#B8456B] text-[26px]">prescriptions</span>
+</div>
+<div>
+<h4 class="font-headline-sm text-headline-sm text-[#2A2327]">Have a doctor's prescription?</h4>
+<p class="font-body-md text-body-md text-[#6B5F64] mt-0.5">Upload a photo of your slip. Our licensed pharmacists review and prepare your medications in minutes.</p>
+</div>
+</div>
+<a class="flex-shrink-0 inline-flex items-center justify-center rounded-full bg-transparent border-[1.5px] border-[#B8456B] text-[#B8456B] hover:bg-[#FAEEF2] transition-colors font-label-lg text-label-lg px-6 py-2.5" data-path="prescriptions" href="#">
+        Upload Prescription
+      </a>
+</div>
+</section>
+<!-- Toast Notification element -->
+<div class="fixed bottom-8 right-8 bg-[#2A2327] text-white px-space-lg py-space-md rounded-full shadow-lg flex items-center gap-space-sm transform translate-y-24 opacity-0 transition-all duration-300 pointer-events-none z-50" id="cart-toast">
+<span class="material-symbols-outlined text-primary-container text-[20px]">check_circle</span>
+<span class="font-label-lg text-label-lg" id="cart-toast-text">Item added to your cart</span>
+</div>
+<script>
+    function addToCart(btn, itemName) {
+      // Micro interaction feedback
+      const originalHTML = btn.innerHTML;
+      btn.innerHTML = '<span class="material-symbols-outlined text-[16px]">done</span><span>Added</span>';
+      btn.classList.add('bg-[#8A3350]');
+
+      // Show toast
+      const toast = document.getElementById('cart-toast');
+      const toastText = document.getElementById('cart-toast-text');
+      if (toast && toastText) {
+        toastText.textContent = itemName + ' added to cart';
+        toast.classList.remove('translate-y-24', 'opacity-0');
+        toast.classList.add('translate-y-0', 'opacity-100');
+
+        setTimeout(() => {
+          toast.classList.add('translate-y-24', 'opacity-0');
+          toast.classList.remove('translate-y-0', 'opacity-100');
+        }, 2200);
+      }
+
+      setTimeout(() => {
+        btn.innerHTML = originalHTML;
+        btn.classList.remove('bg-[#8A3350]');
+      }, 1600);
+    }
+  </script>
+</div></div></main><footer class="w-full bg-surface-container-lowest border-t border-outline-variant/40 py-space-md"><div class="max-w-[1440px] mx-auto px-margin flex items-center justify-between text-body-sm font-body-sm text-on-surface-variant"><p class="m-0">CareCart  |  Delivery across Lagos and Abuja  |  <a class="hover:text-primary transition-colors" data-path="help" href="#">Help</a></p><span class="text-label-md font-label-md text-on-surface-variant/70">© 2024 CareCart Ltd. All rights reserved.</span></div></footer></body></html>

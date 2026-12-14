@@ -1,0 +1,490 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/><meta content="web_dashboard" name="shell-type"/><title>CareCart Admin Portal</title><link href="https://fonts.googleapis.com" rel="preconnect"/><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{"colors":{"on-surface-variant":"#554246","on-secondary-fixed":"#3f001a","primary-fixed":"#ffd9e0","surface-tint":"#a4355c","surface":"#fff8f9","surface-bright":"#fff8f9","on-primary-fixed-variant":"#851c44","on-background":"#201a1e","on-tertiary-fixed":"#201a1d","on-secondary-fixed-variant":"#7c2845","error-container":"#ffdad6","primary-fixed-dim":"#ffb1c4","surface-container":"#f8eaf0","background":"#fff8f9","secondary-container":"#fd8fae","tertiary":"#5b5457","surface-container-high":"#f2e5ea","secondary-fixed-dim":"#ffb1c4","primary-container":"#b8456b","on-primary-fixed":"#3f001a","surface-container-lowest":"#ffffff","surface-container-low":"#fef0f6","on-primary":"#ffffff","secondary":"#9a405d","on-error":"#ffffff","tertiary-container":"#746c6f","on-surface":"#201a1e","tertiary-fixed":"#ebe0e3","on-tertiary-container":"#fbeff3","inverse-on-surface":"#fbedf3","inverse-surface":"#362e32","surface-dim":"#e4d7dc","primary":"#992c53","on-tertiary-fixed-variant":"#4c4548","surface-variant":"#ecdfe4","on-tertiary":"#ffffff","tertiary-fixed-dim":"#cfc4c8","outline-variant":"#dbc0c5","on-primary-container":"#ffedf0","secondary-fixed":"#ffd9e1","on-secondary-container":"#782542","error":"#ba1a1a","inverse-primary":"#ffb1c4","surface-container-highest":"#ecdfe4","on-error-container":"#93000a","on-secondary":"#ffffff","outline":"#887176"},"borderRadius":{"DEFAULT":"1rem","lg":"2rem","xl":"3rem","full":"9999px"},"spacing":{"margin-mobile":"1rem","space-md":"1rem","gutter-mobile":"1rem","margin":"2rem","space-lg":"1.5rem","space-sm":"0.5rem","gutter":"1.5rem","space-xs":"0.25rem","space-2xl":"3rem","space-xl":"2rem"},"fontFamily":{"price-md":["Inter"],"body-lg":["Inter"],"body-md":["Inter"],"body-sm":["Inter"],"headline-lg":["Inter"],"price-lg":["Inter"],"display-lg":["Inter"],"title-md":["Inter"],"headline-lg-mobile":["Inter"],"label-md":["Inter"],"headline-md":["Inter"],"label-lg":["Inter"],"headline-sm":["Inter"]},"fontSize":{"price-md":["1rem",{"lineHeight":"1.25rem","fontWeight":"700"}],"body-lg":["1.125rem",{"lineHeight":"1.75rem","fontWeight":"400"}],"body-md":["1rem",{"lineHeight":"1.5rem","fontWeight":"400"}],"body-sm":["0.875rem",{"lineHeight":"1.25rem","fontWeight":"400"}],"headline-lg":["2rem",{"lineHeight":"2.5rem","letterSpacing":"-0.015em","fontWeight":"600"}],"price-lg":["1.25rem",{"lineHeight":"1.5rem","fontWeight":"700"}],"display-lg":["2.5rem",{"lineHeight":"3rem","letterSpacing":"-0.02em","fontWeight":"600"}],"title-md":["1.125rem",{"lineHeight":"1.5rem","fontWeight":"600"}],"headline-lg-mobile":["1.5rem",{"lineHeight":"2rem","letterSpacing":"-0.01em","fontWeight":"600"}],"label-md":["0.75rem",{"lineHeight":"1rem","letterSpacing":"0.02em","fontWeight":"500"}],"headline-md":["1.5rem",{"lineHeight":"2rem","letterSpacing":"-0.01em","fontWeight":"600"}],"label-lg":["0.875rem",{"lineHeight":"1.25rem","letterSpacing":"0.01em","fontWeight":"600"}],"headline-sm":["1.25rem",{"lineHeight":"1.75rem","fontWeight":"600"}]}}}};</script></head><body class="bg-surface font-body-md text-body-md text-on-surface antialiased"><header class="fixed top-0 left-0 right-0 w-full z-50 bg-surface-container-lowest border-b-[3px] border-primary-container"><div class="h-20 max-w-full px-margin flex items-center justify-between"><div class="flex items-center gap-space-md"><img alt="CareCart Logo" class="h-8 w-auto object-contain" src="https://lh3.googleusercontent.com/aida/ALJJyrAUYrvNEhaWHTXS7-oWNiWbkVUnHCzZgZ9qNi68V6q4vIoUkW2d4IRLvWF6Tea4tss3ZP_O8YYPc2h7_u8ARGXcQuRtaFs7BGmASKN16zErQY7H7skNUDvdlOclV3RMOhaosEPqv631lGG-SqXexMEaQz5VIkyav1HTxaUxEXvB-qgzfuqBDzLz2NNh9dgnu_Z07qJC_xiC8Yi9AfIV5Ngarm-M5JkUuYh8kOh0KjKq"/><span class="font-title-md text-title-md text-on-surface">CareCart Admin</span><span class="rounded-full bg-surface-container-low px-space-sm py-space-xs text-label-md font-label-md text-primary-container border border-outline-variant/50">Pharmacy Console</span></div><div class="flex items-center gap-space-md"><a class="text-label-lg font-label-lg text-on-surface-variant hover:text-on-surface transition-colors" data-path="catalog" href="#">View Storefront</a><div class="w-8 h-8 rounded-full bg-primary-container flex items-center justify-center flex-shrink-0 text-on-primary"><span class="material-symbols-outlined text-[18px]">admin_panel_settings</span></div></div></div></header><div class="flex pt-20 min-h-screen"><aside class="w-64 fixed left-0 top-20 bottom-0 bg-surface-container-lowest border-r border-outline-variant/30 p-space-md overflow-y-auto"><div class="text-label-md font-label-md text-on-surface-variant/70 uppercase px-space-sm mb-space-sm tracking-wider">Management</div><nav class="flex flex-col gap-space-xs" data-active-classes="bg-surface-container-low text-primary-container font-semibold"><a class="flex items-center px-space-md py-space-sm rounded-full text-label-lg font-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="admin-orders" href="#">Orders &amp; Rx</a><a aria-current="page" class="flex items-center px-space-md py-space-sm rounded-full transition-colors bg-surface-container-low text-primary-container font-semibold" data-path="admin-inventory" href="#">Inventory &amp; Drugs</a><a class="flex items-center px-space-md py-space-sm rounded-full text-label-lg font-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="admin-prescriptions" href="#">Prescription Verification</a><a class="flex items-center px-space-md py-space-sm rounded-full text-label-lg font-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="admin-customers" href="#">Customers</a><a class="flex items-center px-space-md py-space-sm rounded-full text-label-lg font-label-lg text-on-surface-variant hover:bg-surface-container-low hover:text-on-surface transition-colors" data-path="admin-settings" href="#">Pharmacy Settings</a></nav></aside><main class="flex-1 pl-64 bg-surface min-h-[calc(100vh-5rem)] p-margin"><div class="flex flex-col w-full">
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md mb-space-xl">
+<div>
+<div class="flex items-center gap-space-sm mb-space-xs">
+<span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-primary-container"></span>
+          Live Pharmacy Stream
+        </span>
+<span class="font-label-md text-label-md text-on-surface-variant">Lagos Main Hub · Store #04</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface">Dispensary &amp; Inventory Dashboard</h1>
+</div>
+<div class="flex items-center gap-space-md">
+<button class="inline-flex items-center justify-center gap-space-xs px-5 py-3 rounded-full bg-surface-container-low text-primary-container hover:bg-surface-container font-label-lg text-label-lg transition-colors shadow-sm" type="button">
+<span class="material-symbols-outlined text-[18px]">file_download</span>
+        Export Stock Report
+      </button>
+<button class="inline-flex items-center justify-center gap-space-xs px-6 py-3 rounded-full bg-primary-container text-on-primary hover:bg-primary font-label-lg text-label-lg shadow-md hover:shadow-lg transition-all" id="open-product-modal" type="button">
+<span class="material-symbols-outlined text-[20px]">add</span>
+        + Add product
+      </button>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-3 gap-gutter mb-space-xl">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-lg text-label-lg text-on-surface-variant">Orders today</span>
+<div class="mt-space-sm flex items-baseline gap-space-xs">
+<span class="font-display-lg text-display-lg text-on-surface">12</span>
+<span class="font-label-md text-label-md text-primary-container font-semibold">+8% vs yesterday</span>
+</div>
+</div>
+<div class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[24px]">local_shipping</span>
+</div>
+</div>
+<div class="mt-space-lg pt-space-md flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-primary-container"></span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">4 out for dispatch</span>
+</div>
+<svg class="w-20 h-6 text-primary-container" fill="none" viewbox="0 0 80 24">
+<path d="M2 18 C 15 12, 25 22, 40 10 C 55 2, 65 14, 78 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-lg text-label-lg text-on-surface-variant">Low stock items</span>
+<div class="mt-space-sm flex items-baseline gap-space-xs">
+<span class="font-display-lg text-display-lg text-[#B45309]">4</span>
+<span class="font-label-md text-label-md px-2 py-0.5 rounded-full bg-amber-50 text-[#B45309] font-medium">Critical</span>
+</div>
+</div>
+<div class="w-12 h-12 rounded-full bg-amber-50 flex items-center justify-center text-[#B45309]">
+<span class="material-symbols-outlined text-[24px]">warning</span>
+</div>
+</div>
+<div class="mt-space-lg pt-space-md flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-[#B45309]"></span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">Requires immediate replenishment</span>
+</div>
+<svg class="w-20 h-6 text-[#B45309]" fill="none" viewbox="0 0 80 24">
+<path d="M2 8 C 20 18, 40 4, 60 16 C 68 20, 74 12, 78 14" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between relative overflow-hidden group hover:shadow-md transition-shadow">
+<div class="flex items-start justify-between">
+<div>
+<span class="font-label-lg text-label-lg text-on-surface-variant">Revenue today</span>
+<div class="mt-space-sm flex items-baseline gap-space-xs">
+<span class="font-display-lg text-display-lg text-primary-container font-headline-lg">₦86,400</span>
+</div>
+</div>
+<div class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[24px]">payments</span>
+</div>
+</div>
+<div class="mt-space-lg pt-space-md flex items-center justify-between">
+<div class="flex items-center gap-2">
+<span class="w-2.5 h-2.5 rounded-full bg-secondary"></span>
+<span class="font-body-sm text-body-sm text-on-surface-variant">From 12 verified orders</span>
+</div>
+<svg class="w-20 h-6 text-primary-container" fill="none" viewbox="0 0 80 24">
+<path d="M2 20 C 18 18, 30 6, 45 12 C 60 16, 68 8, 78 2" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"></path>
+</svg>
+</div>
+</div>
+</div>
+<div class="flex flex-col md:flex-row md:items-center justify-between gap-space-md mb-space-lg">
+<div class="flex items-center gap-space-xl">
+<button class="relative pb-3 font-title-md text-title-md text-primary-container font-semibold transition-colors" id="tab-stock" type="button">
+        Stock
+        <span class="absolute bottom-0 left-0 right-0 h-[3px] bg-primary-container rounded-full"></span>
+</button>
+<button class="relative pb-3 font-title-md text-title-md text-on-surface-variant hover:text-on-surface transition-colors flex items-center gap-2" id="tab-orders" type="button">
+        Orders
+        <span class="px-2 py-0.5 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md">12</span>
+</button>
+</div>
+<div class="flex items-center gap-space-md flex-wrap">
+<div class="relative min-w-[260px]">
+<span class="material-symbols-outlined absolute left-4 top-1/2 -translate-y-1/2 text-primary-container text-[18px]">search</span>
+<input class="w-full pl-11 pr-4 py-2.5 rounded-full bg-surface-container-lowest text-body-sm font-body-sm text-on-surface placeholder:text-on-surface-variant/60 shadow-sm focus:outline-none focus:ring-2 focus:ring-primary-container/30 transition-all" id="table-search" placeholder="Search medication or SKU..." type="text"/>
+</div>
+<div class="flex items-center rounded-full bg-surface-container-lowest p-1 shadow-sm">
+<button class="px-3.5 py-1.5 rounded-full text-label-sm font-label-md bg-surface-container-low text-primary-container font-semibold" type="button">All Items</button>
+<button class="px-3.5 py-1.5 rounded-full text-label-sm font-label-md text-on-surface-variant hover:text-on-surface" type="button">Rx Only</button>
+<button class="px-3.5 py-1.5 rounded-full text-label-sm font-label-md text-[#B45309] hover:bg-amber-50" type="button">Low Stock</button>
+</div>
+</div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl shadow-sm overflow-hidden mb-space-2xl">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low text-on-surface-variant font-label-md text-label-md uppercase tracking-wider">
+<th class="py-space-md px-space-lg font-semibold">Product</th>
+<th class="py-space-md px-space-md font-semibold">Category</th>
+<th class="py-space-md px-space-md font-semibold">Price</th>
+<th class="py-space-md px-space-md font-semibold">Stock Level</th>
+<th class="py-space-md px-space-lg text-right font-semibold">Action</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-transparent font-body-sm text-body-sm text-on-surface">
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-md">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low flex items-center justify-center flex-shrink-0 text-primary-container">
+<span class="material-symbols-outlined text-[22px]">medication</span>
+</div>
+<div>
+<div class="font-title-md text-title-md text-on-surface">Paracetamol 500mg</div>
+<div class="font-label-md text-label-md text-on-surface-variant">SKU: MED-PAR-500 · 20 blister packs</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md text-on-surface-variant">Pain Relief</td>
+<td class="py-space-md px-space-md font-price-md text-price-md text-primary-container font-semibold">₦600</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-2">
+<span class="font-semibold text-on-surface">48 units</span>
+<span class="text-on-surface-variant/70 text-xs">(Optimal)</span>
+</div>
+</td>
+<td class="py-space-md px-space-lg text-right">
+<button class="inline-flex items-center justify-center px-4 py-1.5 rounded-full text-label-md font-label-md text-primary-container bg-surface-container-lowest hover:bg-surface-container-low shadow-sm transition-all" type="button">
+                Restock
+              </button>
+</td>
+</tr>
+<tr class="bg-[#FFFBEB]/70 hover:bg-[#FFFBEB] transition-colors">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-md">
+<div class="w-11 h-11 rounded-lg bg-amber-100 flex items-center justify-center flex-shrink-0 text-[#B45309]">
+<span class="material-symbols-outlined text-[22px]">child_care</span>
+</div>
+<div>
+<div class="font-title-md text-title-md text-on-surface">Baby Wipes (80 pack)</div>
+<div class="font-label-md text-label-md text-on-surface-variant">SKU: HYG-BBY-080 · Fragrance-free</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md text-on-surface-variant">Baby Care</td>
+<td class="py-space-md px-space-md font-price-md text-price-md text-primary-container font-semibold">₦1,200</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-label-md font-label-md font-semibold bg-[#FEF3C7] text-[#B45309]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#B45309]"></span>
+                  Low (3 units)
+                </span>
+</div>
+</td>
+<td class="py-space-md px-space-lg text-right">
+<button class="inline-flex items-center justify-center px-4 py-1.5 rounded-full text-label-md font-label-md text-primary-container bg-surface-container-lowest hover:bg-surface-container-low shadow-sm transition-all" type="button">
+                Restock
+              </button>
+</td>
+</tr>
+<tr class="bg-[#FFFBEB]/70 hover:bg-[#FFFBEB] transition-colors">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-md">
+<div class="w-11 h-11 rounded-lg bg-amber-100 flex items-center justify-center flex-shrink-0 text-[#B45309]">
+<span class="material-symbols-outlined text-[22px]">device_thermostat</span>
+</div>
+<div>
+<div class="font-title-md text-title-md text-on-surface">Digital Thermometer</div>
+<div class="font-label-md text-label-md text-on-surface-variant">SKU: DEV-THM-001 · Quick-read LCD</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md text-on-surface-variant">First Aid</td>
+<td class="py-space-md px-space-md font-price-md text-price-md text-primary-container font-semibold">₦3,200</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-label-md font-label-md font-semibold bg-[#FEF3C7] text-[#B45309]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#B45309]"></span>
+                  Low / Out of stock (0 units)
+                </span>
+</div>
+</td>
+<td class="py-space-md px-space-lg text-right">
+<button class="inline-flex items-center justify-center px-4 py-1.5 rounded-full text-label-md font-label-md text-primary-container bg-surface-container-lowest hover:bg-surface-container-low shadow-sm transition-all" type="button">
+                Restock
+              </button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-md">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low flex items-center justify-center flex-shrink-0 text-primary-container">
+<span class="material-symbols-outlined text-[22px]">vaccines</span>
+</div>
+<div>
+<div class="flex items-center gap-2">
+<span class="font-title-md text-title-md text-on-surface">Amoxicillin 500mg (21)</span>
+<span class="inline-flex items-center px-2 py-0.5 rounded-full text-[11px] font-semibold bg-[#FDF2F2] text-[#B3261E]">
+                      Rx Required
+                    </span>
+</div>
+<div class="font-label-md text-label-md text-on-surface-variant">SKU: RX-AMX-521 · Pharmacist verify</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-1.5">
+<span class="text-on-surface-variant">Antibiotics</span>
+</div>
+</td>
+<td class="py-space-md px-space-md font-price-md text-price-md text-primary-container font-semibold">₦2,600</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-2">
+<span class="font-semibold text-on-surface">18 units</span>
+<span class="text-on-surface-variant/70 text-xs">(Reorder at 10)</span>
+</div>
+</td>
+<td class="py-space-md px-space-lg text-right">
+<button class="inline-flex items-center justify-center px-4 py-1.5 rounded-full text-label-md font-label-md text-primary-container bg-surface-container-lowest hover:bg-surface-container-low shadow-sm transition-all" type="button">
+                Restock
+              </button>
+</td>
+</tr>
+<tr class="bg-[#FFFBEB]/70 hover:bg-[#FFFBEB] transition-colors">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-md">
+<div class="w-11 h-11 rounded-lg bg-amber-100 flex items-center justify-center flex-shrink-0 text-[#B45309]">
+<span class="material-symbols-outlined text-[22px]">vital_signs</span>
+</div>
+<div>
+<div class="font-title-md text-title-md text-on-surface">Vitamin C 1000mg Effervescent</div>
+<div class="font-label-md text-label-md text-on-surface-variant">SKU: SUP-VTC-100 · 20 tablets/tube</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md text-on-surface-variant">Vitamins</td>
+<td class="py-space-md px-space-md font-price-md text-price-md text-primary-container font-semibold">₦2,500</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-space-xs">
+<span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full text-label-md font-label-md font-semibold bg-[#FEF3C7] text-[#B45309]">
+<span class="w-1.5 h-1.5 rounded-full bg-[#B45309]"></span>
+                  Low (4 units)
+                </span>
+</div>
+</td>
+<td class="py-space-md px-space-lg text-right">
+<button class="inline-flex items-center justify-center px-4 py-1.5 rounded-full text-label-md font-label-md text-primary-container bg-surface-container-lowest hover:bg-surface-container-low shadow-sm transition-all" type="button">
+                Restock
+              </button>
+</td>
+</tr>
+<tr class="hover:bg-surface-container-low/50 transition-colors">
+<td class="py-space-md px-space-lg">
+<div class="flex items-center gap-space-md">
+<div class="w-11 h-11 rounded-lg bg-surface-container-low flex items-center justify-center flex-shrink-0 text-primary-container">
+<span class="material-symbols-outlined text-[22px]">sanitizer</span>
+</div>
+<div>
+<div class="font-title-md text-title-md text-on-surface">Hand Sanitizer 250ml</div>
+<div class="font-label-md text-label-md text-on-surface-variant">SKU: HYG-SAN-250 · 75% Ethyl Alcohol</div>
+</div>
+</div>
+</td>
+<td class="py-space-md px-space-md text-on-surface-variant">First Aid &amp; Hygiene</td>
+<td class="py-space-md px-space-md font-price-md text-price-md text-primary-container font-semibold">₦1,100</td>
+<td class="py-space-md px-space-md">
+<div class="flex items-center gap-2">
+<span class="font-semibold text-on-surface">32 units</span>
+<span class="text-on-surface-variant/70 text-xs">(Optimal)</span>
+</div>
+</td>
+<td class="py-space-md px-space-lg text-right">
+<button class="inline-flex items-center justify-center px-4 py-1.5 rounded-full text-label-md font-label-md text-primary-container bg-surface-container-lowest hover:bg-surface-container-low shadow-sm transition-all" type="button">
+                Restock
+              </button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="px-space-lg py-space-md bg-surface-container-low flex flex-col sm:flex-row items-center justify-between gap-space-md">
+<span class="font-body-sm text-body-sm text-on-surface-variant">
+        Showing <span class="font-semibold text-on-surface">6</span> of <span class="font-semibold text-on-surface">148</span> cataloged pharmaceutical items
+      </span>
+<div class="flex items-center gap-2">
+<button class="px-3.5 py-1.5 rounded-full text-label-md font-label-md text-on-surface-variant bg-surface-container-lowest shadow-sm hover:text-on-surface transition-colors" type="button">Previous</button>
+<button class="w-8 h-8 rounded-full text-label-md font-label-md bg-primary-container text-on-primary font-semibold flex items-center justify-center" type="button">1</button>
+<button class="w-8 h-8 rounded-full text-label-md font-label-md text-on-surface-variant hover:bg-surface-container transition-colors flex items-center justify-center" type="button">2</button>
+<button class="w-8 h-8 rounded-full text-label-md font-label-md text-on-surface-variant hover:bg-surface-container transition-colors flex items-center justify-center" type="button">3</button>
+<button class="px-3.5 py-1.5 rounded-full text-label-md font-label-md text-on-surface-variant bg-surface-container-lowest shadow-sm hover:text-on-surface transition-colors" type="button">Next</button>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-3 gap-gutter">
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-title-md text-title-md text-on-surface">Storage Compliance</span>
+<span class="material-symbols-outlined text-primary-container text-[20px]">ac_unit</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Cold-chain vault temperature monitored automatically every 15 minutes.</p>
+<div class="flex items-baseline gap-2 mb-space-xs">
+<span class="font-headline-lg text-headline-lg text-on-surface font-semibold">4.2°C</span>
+<span class="text-label-md font-label-md text-on-surface-variant">Target: 2.0°C – 8.0°C</span>
+</div>
+<div class="w-full bg-surface-container-high h-2 rounded-full overflow-hidden mb-space-xs">
+<div class="bg-primary-container h-full rounded-full w-3/5"></div>
+</div>
+</div>
+<div class="mt-space-md pt-space-sm text-label-md font-label-md text-on-surface-variant flex items-center gap-1.5">
+<span class="material-symbols-outlined text-[16px] text-primary-container">verified</span>
+        Sensors calibrated 4 hours ago
+      </div>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-title-md text-title-md text-on-surface">Expiring Batches (30 Days)</span>
+<span class="material-symbols-outlined text-[#B45309] text-[20px]">event_busy</span>
+</div>
+<div class="flex flex-col gap-space-sm">
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Cough Expectorant Syrup</span>
+<span class="font-label-md text-label-md text-[#B45309]">14 bottles · Nov 28</span>
+</div>
+<div class="flex items-center justify-between p-2 rounded-lg bg-surface-container-low">
+<span class="font-label-md text-label-md font-semibold text-on-surface">Hydrocortisone Cream 1%</span>
+<span class="font-label-md text-label-md text-[#B45309]">8 tubes · Dec 05</span>
+</div>
+</div>
+</div>
+<button class="mt-space-md w-full py-2 rounded-full bg-surface-container-low text-primary-container font-label-md text-label-md hover:bg-surface-container transition-colors text-center" type="button">
+        Review Expiry Schedule
+      </button>
+</div>
+<div class="bg-surface-container-lowest rounded-xl p-space-lg shadow-sm flex flex-col justify-between">
+<div>
+<div class="flex items-center justify-between mb-space-md">
+<span class="font-title-md text-title-md text-on-surface">Fast Dispatch Lane</span>
+<span class="material-symbols-outlined text-primary-container text-[20px]">bolt</span>
+</div>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-space-md">Ready-packed OTC bundles awaiting rider pickup at gate 2.</p>
+<div class="flex items-center gap-space-md">
+<div class="w-12 h-12 rounded-full bg-surface-container-low flex items-center justify-center text-primary-container font-headline-sm text-headline-sm font-semibold">
+            7
+          </div>
+<div>
+<div class="font-title-md text-title-md text-on-surface">Packages Sealed</div>
+<div class="font-label-md text-label-md text-on-surface-variant">Average dispatch lag: 9m</div>
+</div>
+</div>
+</div>
+<button class="mt-space-md w-full py-2 rounded-full bg-primary-container text-on-primary font-label-md text-label-md hover:bg-primary transition-colors text-center shadow-sm" type="button">
+        Dispatch All Ready Items
+      </button>
+</div>
+</div>
+<div class="fixed inset-0 z-50 flex items-center justify-center bg-inverse-surface/40 backdrop-blur-sm hidden" id="add-product-modal">
+<div class="bg-surface-container-lowest rounded-xl shadow-xl p-space-xl max-w-lg w-full mx-margin relative">
+<div class="flex items-center justify-between mb-space-lg">
+<div>
+<h3 class="font-headline-sm text-headline-sm text-on-surface">Add Dispensary Product</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Register a new drug SKU into central store inventory</p>
+</div>
+<button class="w-8 h-8 rounded-full bg-surface-container flex items-center justify-center text-on-surface-variant hover:text-on-surface" id="close-modal" type="button">
+<span class="material-symbols-outlined text-[18px]">close</span>
+</button>
+</div>
+<form class="space-y-space-md" id="product-form">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1">Product Name</label>
+<input class="w-full px-4 py-2.5 rounded-full bg-surface-container-lowest text-body-sm font-body-sm text-on-surface shadow-sm focus:outline-none focus:ring-2 focus:ring-primary-container/30 transition-all" placeholder="e.g. Ibuprofen 400mg Softgels" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1">Category</label>
+<select class="w-full px-4 py-2.5 rounded-full bg-surface-container-lowest text-body-sm font-body-sm text-on-surface shadow-sm focus:outline-none focus:ring-2 focus:ring-primary-container/30">
+<option>Pain Relief</option>
+<option>Antibiotics</option>
+<option>Vitamins</option>
+<option>Baby Care</option>
+<option>First Aid &amp; Hygiene</option>
+</select>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1">Price (₦)</label>
+<input class="w-full px-4 py-2.5 rounded-full bg-surface-container-lowest text-body-sm font-body-sm text-on-surface shadow-sm focus:outline-none focus:ring-2 focus:ring-primary-container/30 transition-all" placeholder="e.g. 1,500" type="text"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-space-md">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1">Initial Stock</label>
+<input class="w-full px-4 py-2.5 rounded-full bg-surface-container-lowest text-body-sm font-body-sm text-on-surface shadow-sm focus:outline-none focus:ring-2 focus:ring-primary-container/30 transition-all" placeholder="50" type="number"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1">Prescription Rule</label>
+<div class="flex items-center gap-2 mt-2">
+<input class="rounded text-primary-container focus:ring-primary-container" id="rx-check" type="checkbox"/>
+<label class="font-body-sm text-body-sm text-on-surface" for="rx-check">Rx Required</label>
+</div>
+</div>
+</div>
+<div class="pt-space-md flex items-center justify-end gap-space-md">
+<button class="px-5 py-2.5 rounded-full text-label-lg font-label-lg text-on-surface-variant hover:bg-surface-container transition-colors" id="cancel-modal" type="button">Cancel</button>
+<button class="px-6 py-2.5 rounded-full bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors shadow-sm" type="submit">Save &amp; List</button>
+</div>
+</form>
+</div>
+</div>
+</div>
+<script>
+  (function() {
+    const modal = document.getElementById('add-product-modal');
+    const openBtn = document.getElementById('open-product-modal');
+    const closeBtn = document.getElementById('close-modal');
+    const cancelBtn = document.getElementById('cancel-modal');
+    const form = document.getElementById('product-form');
+
+    function toggleModal(show) {
+      if (modal) {
+        if (show) {
+          modal.classList.remove('hidden');
+        } else {
+          modal.classList.add('hidden');
+        }
+      }
+    }
+
+    if (openBtn) openBtn.addEventListener('click', () => toggleModal(true));
+    if (closeBtn) closeBtn.addEventListener('click', () => toggleModal(false));
+    if (cancelBtn) cancelBtn.addEventListener('click', () => toggleModal(false));
+
+    if (form) {
+      form.addEventListener('submit', (e) => {
+        e.preventDefault();
+        toggleModal(false);
+      });
+    }
+
+    const tabStock = document.getElementById('tab-stock');
+    const tabOrders = document.getElementById('tab-orders');
+
+    if (tabOrders) {
+      tabOrders.addEventListener('click', () => {
+        alert('Navigating to Live Orders verification queue...');
+      });
+    }
+
+    const restockButtons = document.querySelectorAll('button:not(#open-product-modal):not(#tab-stock):not(#tab-orders):not(#close-modal):not(#cancel-modal)');
+    restockButtons.forEach(btn => {
+      if (btn.textContent.trim() === 'Restock') {
+        btn.addEventListener('click', function() {
+          const originalText = this.textContent;
+          this.textContent = 'Requested ✓';
+          this.classList.add('bg-primary-container', 'text-on-primary');
+          setTimeout(() => {
+            this.textContent = originalText;
+            this.classList.remove('bg-primary-container', 'text-on-primary');
+          }, 2000);
+        });
+      }
+    });
+  })();
+</script></main></div></body></html>

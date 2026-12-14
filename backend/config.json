@@ -1,0 +1,38 @@
+{
+  "name": "CareCart",
+  "tagline": "Care, one click away.",
+  "primary": "#B8456B",
+  "currency": "KSh",
+  "delivery_fee": 1500,
+  "admin_password": "admin123",
+  "session_secret": "carecart-local-session-change-me",
+  "db": {
+    "host": "127.0.0.1",
+    "port": 3306,
+    "user": "root",
+    "password": "",
+    "name": "carecart"
+  },
+  "products": [
+    {"name":"Paracetamol 500mg","category":"Pain Relief","price":500,"stock":30,"requires_rx":0,"emoji":"💊","image":"professional_e_commerce_catalogue_studio_product_photo_of_paracetamol/screen.png"},
+    {"name":"Ibuprofen 400mg","category":"Pain Relief","price":800,"stock":18,"requires_rx":0,"emoji":"💊","image":"professional_e_commerce_catalogue_studio_product_photo_of_ibuprofen_400mg._one/screen.png"},
+    {"name":"Diclofenac Tablets","category":"Pain Relief","price":1200,"stock":4,"requires_rx":0,"emoji":"💊","image":"professional_e_commerce_catalogue_studio_product_photo_of_diclofenac._one/screen.png"},
+    {"name":"Cough Relief Syrup","category":"Cold & Flu","price":1800,"stock":15,"requires_rx":0,"emoji":"🧴","image":"professional_e_commerce_catalogue_studio_product_photo_of_cough_relief/screen.png"},
+    {"name":"Vitamin C 1000mg","category":"Vitamins","price":2200,"stock":22,"requires_rx":0,"emoji":"🍊","image":"professional_e_commerce_catalogue_studio_product_photo_of_vitamin_c_1000mg.png/screen.png"},
+    {"name":"Daily Multivitamins","category":"Vitamins","price":3500,"stock":12,"requires_rx":0,"emoji":"🧡","image":"professional_e_commerce_catalogue_studio_product_photo_of_multivitamin_daily/screen.png"},
+    {"name":"Baby Diapers Small","category":"Baby Care","price":4800,"stock":9,"requires_rx":0,"emoji":"🍼","image":"professional_studio_product_photo_of_a_rectangular_pouch_of_cleansing_wipes/screen.png"},
+    {"name":"Baby Wipes","category":"Baby Care","price":1800,"stock":25,"requires_rx":0,"emoji":"🧻","image":"professional_studio_product_photo_of_a_rectangular_pouch_of_cleansing_wipes/screen.png"},
+    {"name":"Antiseptic Solution","category":"First Aid","price":1500,"stock":20,"requires_rx":0,"emoji":"🧴","image":"professional_e_commerce_catalogue_studio_product_photo_of_antiseptic._one/screen.png"},
+    {"name":"Plasters Assorted","category":"First Aid","price":700,"stock":40,"requires_rx":0,"emoji":"🩹","image":"professional_e_commerce_catalogue_studio_product_photo_of_plasters._one_flat/screen.png"},
+    {"name":"Digital Thermometer","category":"First Aid","price":5500,"stock":6,"requires_rx":0,"emoji":"🌡️","image":"professional_e_commerce_catalogue_studio_product_photo_of_digital/screen.png"},
+    {"name":"Amoxicillin 500mg","category":"Antibiotics","price":3000,"stock":10,"requires_rx":1,"emoji":"💊","image":"professional_e_commerce_catalogue_studio_product_photo_of_amoxicillin/screen.png"},
+    {"name":"Azithromycin 500mg","category":"Antibiotics","price":4200,"stock":3,"requires_rx":1,"emoji":"💊","image":"professional_e_commerce_catalogue_studio_product_photo_of_azithromycin_500mg/screen.png"},
+    {"name":"Ciprofloxacin 500mg","category":"Antibiotics","price":3800,"stock":0,"requires_rx":1,"emoji":"💊","image":"professional_e_commerce_catalogue_studio_product_photo_of_ciprofloxacin_500mg/screen.png"},
+    {"name":"Saline Nasal Spray","category":"Cold & Flu","price":1300,"stock":16,"requires_rx":0,"emoji":"💧","image":"professional_e_commerce_catalogue_studio_product_photo_of_saline_spray._one/screen.png"},
+    {"name":"Zinc Tablets","category":"Vitamins","price":1600,"stock":14,"requires_rx":0,"emoji":"🔵","image":"professional_e_commerce_catalogue_studio_product_photo_of_zinc_vitamin_c/screen.png"},
+    {"name":"Hand Sanitizer","category":"First Aid","price":1000,"stock":28,"requires_rx":0,"emoji":"🧴","image":"professional_e_commerce_catalogue_studio_product_photo_of_hand_sanitizer.png/screen.png"},
+    {"name":"Baby Lotion","category":"Baby Care","price":2600,"stock":11,"requires_rx":0,"emoji":"🧴","image":"professional_e_commerce_catalogue_studio_product_photo_of_baby_lotion._one/screen.png"},
+    {"name":"Artemether/Lumefantrine","category":"Antibiotics","price":2800,"stock":8,"requires_rx":1,"emoji":"💊","image":"professional_e_commerce_catalogue_studio_product_photo_of_malaria_treatment/screen.png"},
+    {"name":"Pain Relief Balm","category":"Pain Relief","price":900,"stock":19,"requires_rx":0,"emoji":"🫙","image":"professional_e_commerce_catalogue_studio_product_photo_of_pain_balm._one_small/screen.png"}
+  ]
+}
